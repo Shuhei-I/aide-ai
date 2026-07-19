@@ -1,0 +1,4 @@
+interface:
+  display_name: "価値すり合わせ"
+  short_description: "本質的な顧客価値と守るべき価値を社長と丁寧に整理する"
+  default_prompt: "Use $value-alignment to clarify the essential customer value behind this idea before project planning."

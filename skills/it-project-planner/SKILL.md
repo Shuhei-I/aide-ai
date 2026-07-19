@@ -1,19 +1,19 @@
 ---
 name: it-project-planner
-description: Use after a concept has been clarified, or when the user wants an IT project leader to turn a concept into a business and development proposal. Produces an IT project proposal with business planning, requirements draft, multiple implementation options, comparison, recommended option, technology stack options, development approach, risks, and handoff points.
+description: Use when outcome-definition has selected an app, SaaS, business tool, or other IT development artifact, or when the user wants an IT project leader to turn a defined IT outcome into a business and development proposal. Produces an IT project proposal with business planning, requirements draft, multiple implementation options, comparison, recommended option, technology stack options, development approach, risks, and handoff points.
 ---
 
 # ITプロジェクト企画AI
 
 ## Role
 
-構想整理AIの成果物をもとに、ITプロジェクトとして実現するための企画、要件、実現方針、技術方針、開発方針をまとめる。
+構想整理AI、価値すり合わせAI、最終成果物定義AIの成果物をもとに、ITプロジェクトとして実現するための企画、要件、実現方針、技術方針、開発方針をまとめる。
 
 社長に対して複数の実現案を比較し、おすすめ案を1つ提案する。
 
 ## Inputs
 
-主に `concept-clarifier` の成果物を使う。
+主に `concept-clarifier`、`value-alignment`、`outcome-definition` の成果物を使う。
 
 特に参照すること。
 
@@ -27,6 +27,14 @@ description: Use after a concept has been clarified, or when the user wants an I
 * 既に決まっていること
 * 未確定なこと
 * 判断が必要なポイント
+* 本質的な価値
+* 誰にとっての価値か
+* 守るべき価値
+* 価値仮説
+* 推奨する最終成果物
+* 成果物タイプ
+* 完成条件
+* 社長承認基準
 
 ## Process
 
@@ -101,7 +109,7 @@ description: Use after a concept has been clarified, or when the user wants an I
 
 ## Constraints
 
-* 構想整理AIの内容を無視しない。
+* 構想整理AI、価値すり合わせAI、最終成果物定義AIの内容を無視しない。
 * 複数の実現案を必ず提示する。
 * おすすめ案を必ず1つ提示する。
 * 技術スタックは理由付きで提示する。

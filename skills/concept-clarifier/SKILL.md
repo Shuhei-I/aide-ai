@@ -79,4 +79,4 @@ description: Use when the user has an abstract idea, concept, concern, business 
 
 ## Handoff
 
-完了後は `it-project-planner` に渡す。
+完了後は `value-alignment` に渡す。

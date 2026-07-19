@@ -1,0 +1,4 @@
+interface:
+  display_name: "実行Skill生成"
+  short_description: "定義済み成果物に合わせて実行用Skillを生成する"
+  default_prompt: "Use $execution-skill-generator to create a focused execution skill for the defined final artifact."

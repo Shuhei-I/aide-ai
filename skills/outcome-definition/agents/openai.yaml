@@ -1,0 +1,4 @@
+interface:
+  display_name: "成果物定義"
+  short_description: "本質価値から最終成果物と社長承認基準を明確に定義する"
+  default_prompt: "Use $outcome-definition to decide the right final artifact and completion criteria from the aligned value."
